@@ -1,5 +1,5 @@
 import { create } from "zustand/react";
-import type { MeshSettings } from "../types/mesh";
+import type { MeshSettings } from "../types/Mesh";
 
 interface BC {
     isActive : boolean

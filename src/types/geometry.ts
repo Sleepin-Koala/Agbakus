@@ -1,10 +1,5 @@
-// 1. Définition des types de formes disponibles
 export type GeometryType = 'pave' | 'cylindre';
 
-
-
-
-// 2. Interface globale de configuration (Sert souvent pour les formulaires / inputs)
 export interface GeometrySettings {
   type: GeometryType;
   longueur: number;   // cube / pavé
@@ -26,7 +21,6 @@ export interface CylinderPart {
   rayon: number;
   hauteur: number;
 }
-
 
 export const DEFAULT_GEOMETRY_SETTINGS: GeometrySettings = {
   type: "pave",

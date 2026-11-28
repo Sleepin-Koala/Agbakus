@@ -1,20 +1,9 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import "./app.css"
-import App from "./app"
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
 
-
-async function main() {
-
-
-  createRoot(document.getElementById('root')!).render(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
-
-}
-
-main();
-
-
+ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+);
